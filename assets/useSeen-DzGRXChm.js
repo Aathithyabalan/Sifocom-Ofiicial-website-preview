@@ -1,0 +1,1 @@
+import{r as t}from"./react-vendor-BekybW7I.js";function i(n="0px 0px -25% 0px"){const r=t.useRef(null),[s,o]=t.useState(!1);return t.useEffect(()=>{const e=new IntersectionObserver(([c])=>{c.isIntersecting&&(o(!0),e.disconnect())},{rootMargin:n});return e.observe(r.current),()=>e.disconnect()},[n]),[r,s]}export{i as u};

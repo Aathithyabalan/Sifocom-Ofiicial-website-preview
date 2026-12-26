@@ -1,0 +1,1 @@
+import{j as r,L as a}from"./react-vendor-BekybW7I.js";const i="_crumbs_1a2ci_1",n={crumbs:i};function u({up:s,to:c,here:e}){return r.jsx("nav",{className:n.crumbs,"aria-label":"You are here",children:r.jsxs("ol",{children:[r.jsx("li",{children:r.jsx(a,{to:c,children:s})}),r.jsx("li",{"aria-current":"page",children:e})]})})}export{u as C};
